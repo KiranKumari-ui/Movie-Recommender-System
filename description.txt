@@ -1,0 +1,11 @@
+movie recommender sysytem - content based 
+
+library used : Pandas , numpy nltk
+datset used : tmdb_5000_movies.csv and tmdb_5000_credits.csv 
+merge both the data
+preprocessing : extracting useful info from the columns like genres, keyword , cast(from cast extracting first three characters) , crew (fetching only director name)
+creating tags from the  overview, genres, keywords, cast and crew
+apply porter stemmer on tags 
+apply countvectorizer and tfidf vectorizer on updated tags by chosoing 5000 most commonly used word and apply stopwords
+use cosine similarity for calculating similarities in movies using transformed vector of movies
+implemented tfidf for vectorization 
